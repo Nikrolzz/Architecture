@@ -23,7 +23,7 @@ C - Прямая l перпендикулярна прямой c
 
 ## 3
 
-![img](/img/Screenshot_14.png)
+![img](/img/Screenshot_15.png)
 
 ## 4 
 !(!A & B) & !(!B & A)
