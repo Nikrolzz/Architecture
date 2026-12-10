@@ -27,29 +27,37 @@ C - Прямая l перпендикулярна прямой c
 
 ![Img](/img/Screenshot_81.png)
 
+[Таблица истинности](https://1drv.ms/x/c/1f6db902c577ae04/IQDsGlHQXxbPSI2Jczz0NCSHAcDY3PoVaaVjZWdW6T0ywcw?e=U1OHZF)
+
 ## 4 
-!(!A & B) & !(!B & A)
+!(!A & B) | !(!B & A)
 
-(A | !B) & !(!B & A)
+(A | !B) | !(!B & A)
 
-(A | !B) & (B | !A)
+(A | !B) | (B | !A)
 
-(A & B) | (A & !A) | (!B & B) | (!B & !A)
+(A | !A) | (B | !B)
 
-(A & B) | 0 | 0 | (!B & !A)/
+1 | 1
 
+Ответ: 1
 
-Ответ: (A & B) | (!A & !B)
 
 ## 5
 
-((!X -> !Y)->(Y -> X)) | (X ->!Y)
+((!X -> !Y) -> (Y -> X)) | (X -> !Y)
 
-((X |!Y)-> (!Y | X)) | (!X | !Y)
+((X | !Y) -> (!Y | X)) | (!X | !Y)
 
 !(X | !Y) | (!Y | X) | (!X | !Y)
 
-(!X & Y) | !Y | X |!X | !Y
+(!X & Y) | !Y | X | !X | !Y
+
+(!X & Y) | (X | !X) | (!Y | !Y)
+
+(!X & Y) | 1 | !Y
+
+Ответ: 1
 
 # Вариант 25
 ## №2
