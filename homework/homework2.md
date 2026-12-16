@@ -3,7 +3,7 @@
 ## №1
 f(x,y,z)=((((x|y) ↓z)|y)↓z)
 
-![img](/img/Снимок.png)
+![img](img/Screenshot.png)
 
-[Таблица](/homework/values.xlxs)
+[Таблица](values.xlsx)
 
