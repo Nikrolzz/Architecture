@@ -29,6 +29,8 @@ C - Прямая l перпендикулярна прямой c
 
 [Таблица истинности](https://1drv.ms/x/c/1f6db902c577ae04/IQDsGlHQXxbPSI2Jczz0NCSHAcDY3PoVaaVjZWdW6T0ywcw?e=U1OHZF)
 
+[Решение](/homework/circuitjs-20261210-014059.txt)
+
 ## 4 
 !(!A & B) | !(!B & A)
 
